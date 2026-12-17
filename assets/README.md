@@ -10,8 +10,8 @@ An article card component built from the Blog Preview Card challenge design. The
 
 ## Links
 
-- Live site: (حط اللينك)
-- Code: (حط اللينك)
+- Live site: (https://github.com/MahmoudAlqirsh/Blog-preview-card)
+- Code: (https://mahmoudalqirsh.github.io/Blog-preview-card/)
 
 ## How I built it
 
