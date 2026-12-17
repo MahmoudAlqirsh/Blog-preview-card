@@ -12,61 +12,61 @@
 body{
   font-family: "Figtree", sans-serif;
   background-color: var(--Yellow);
-  font-size: 16px;
+  font-size: 1rem;
 }
 main{
   display: flex;
   align-items: center;
   justify-content: center;
   min-height: 100vh;
-  padding: 24px;
+  padding: 1rem;
 }
 .container{
-  padding: 20px;
+  padding: 1.25rem;
   width: 100%;
-  max-width: 350px;
+  max-width: 21.9rem;
   border: 1px solid black;
   background-color: var(--White);
-  border-radius: 15px;
-  box-shadow: 8px 8px 0 0px black;
+  border-radius: .9rem;
+  box-shadow: .5rem .5rem 0 0 black;
 }
 .container >img{
   width: 100%;
   display: block;
-  border-radius: 15px;
+  border-radius: .9rem;
 }
-.container .content .tag{
+.tag{
   display: inline-block;
   font-weight: 800;
-  padding: 5px 5px;
-  margin: 10px 0;
+  padding: .3125rem .75rem;
+  margin: .625rem 0;
   background-color: var(--Yellow);
-  border-radius: 5px;
+  border-radius: .3125rem;
 }
-.container .content .date{
-  margin: 5px 0;
+.date{
+  margin: .3125rem 0;
   color: var(--Gray-950);
 }
-.container .content h1{
-  font-size: 24px;
-  margin: 15px 0;
+.title{
+  font-size: 1.5rem;
+  margin: .9375rem 0;
   font-weight: 800;
   transition: 0.3s ease;
 }
-.container .content h1:hover{
+.title:hover{
   color: var(--Yellow);
 }
-.container .content p{
+.description{
   color: var(--Gray-500);
 }
-.container .auther{
+.auther{
   display: flex;
   align-items: center;
-  gap: 10px;
-  margin-top: 25px;
+  gap: .625rem;
+  margin-block-start: 25px;
 }
 .container .auther img{
-  width: 35px;
+  width: 2.1875rem;
 }
 .container .auther span{
   font-weight: 800;
